@@ -1,7 +1,15 @@
+:root {
+    --main-color: rgb(221, 189, 10);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -25,13 +33,13 @@ a {
     display: flex;
     justify-content: space-between;
     background-color: white;
-    padding: 20px 30px;
+    padding: 15px 30px;
     align-items: center;
     box-shadow: 8px 8px 5px gray;
 }
 
 .tel {
-    background-color: gold;
+    background-color: var(--main-color);
     color: white;
     font-size: 30px;
     font-weight: 500;
@@ -72,7 +80,7 @@ ul a {
 
 ul a:hover {
     transform: scale(1);
-    color: gold;
+    color: var(--main-color);
 }
 
 .logo {
@@ -89,15 +97,16 @@ ul a:hover {
     cursor: pointer;
     color: white;
     display: none;
+    background: none;
     justify-content: center;
     align-items: center;
-    box-shadow: 2px 5px 10px gray;
 }
 
 /* COURSES */
 .coures {
     width: 100%;
     min-height: 100vh;
+    padding-top: 100px;
     background-image: linear-gradient(rgba(0, 0, 0, 0.253), rgba(0, 0, 0, 0.13)), url("files/slider_background\ school\ image1.jpg");
     background-repeat: no-repeat;
     background-size: cover;
@@ -118,7 +127,7 @@ span {
 }
 
 .edu {
-    background-color: gold;
+    background-color: var(--main-color);
     padding: 20px 30px;
 }
 
@@ -144,14 +153,14 @@ span {
 
 .more:hover {
     background-color: rgb(138, 118, 6);
-    color: gold;
+    color: var(--main-color);
     transform: translatex(-4px) scale(1);
     box-shadow: 0 0 10px gray;
 }
 
 .icon {
     font-size: 50px;
-    color: gold;
+    color: var(--main-color);
 }
 
 
@@ -241,15 +250,16 @@ span {
 .populars {
     width: 100%;
     min-height: 100vh;
+    padding-top: 100px;
 }
 
 .popular {
     text-align: center;
-    margin-top: 100px;
+    margin-top: 90px;
 }
 
 .line {
-    border-bottom: 4px solid gold;
+    border-bottom: 4px solid var(--main-color);
     width: 70px;
     margin: 0 auto;
 }
@@ -325,7 +335,7 @@ span {
 .author a {
     color: white;
     font-size: 25px;
-    background-color: gold;
+    background-color: var(--main-color);
 }
 
 /* ENDS */
@@ -354,15 +364,15 @@ span {
 }
 
 @media (max-width: 600px) {
-    .guides h1{
+    .guides h1 {
         font-size: 23px;
     }
 
-    .guides p{
+    .guides p {
         font-size: 19px;
     }
 
-    
+
 }
 
 
@@ -371,12 +381,13 @@ span {
 .register {
     display: flex;
     height: 100%;
+    padding-top: 50px;
 }
 
 .left {
     width: 100%;
     height: 60vh;
-    background-color: gold;
+    background-color: var(--main-color);
 }
 
 .forms {
@@ -396,8 +407,8 @@ span {
 }
 
 .forms p {
-    margin-bottom: 80px;
     font-size: 20px;
+    padding-bottom: 100px;
 }
 
 .forms a {
@@ -411,7 +422,7 @@ span {
 
 .forms a:hover {
     transform: translateY(-5) scale(1);
-    color: gold;
+    color: var(--main-color);
     box-shadow: 0 0 30px gray;
 }
 
@@ -447,7 +458,7 @@ input {
 button {
     width: 60%;
     height: 40px;
-    background-color: gold;
+    background-color: var(--main-color);
     border: none;
     text-transform: uppercase;
     font-size: 15px;
@@ -506,6 +517,16 @@ button a {
         font-size: 23px;
     }
 
+    .forms p {
+        font-size: 17px;
+        padding: 10px;
+        line-height: 25px;
+    }
+
+    /* .forms a {
+     margin-top: 30px;
+    } */
+
     span {
         font-size: 30px;
     }
@@ -520,12 +541,10 @@ button a {
     }
 
     input {
-        font-size: 10px;
+        font-size: 15px;
         height: 40px;
     }
 }
-
-
 
 
 /* ENDS */
@@ -535,6 +554,7 @@ button a {
     width: 100%;
     height: 100%;
     background-color: rgb(252, 247, 247);
+    padding-top: 100px;
 }
 
 .service {
@@ -567,7 +587,7 @@ button a {
 }
 
 .service-details i {
-    color: gold;
+    color: var(--main-color);
     font-size: 50px;
     margin-bottom: 40px;
 }
@@ -629,6 +649,8 @@ button a {
     background-image: linear-gradient(rgba(0, 0, 0, 0.774), rgba(0, 0, 0, 0.726)), url("files/testimonials_background.jpg");
     background-repeat: no-repeat;
     background-position: center;
+    background-size: cover;
+    padding-top: 100px;
 }
 
 .testimonias h1 {
@@ -637,6 +659,7 @@ button a {
     text-transform: capitalize;
     font-size: 40px;
     color: white;
+
 }
 
 .graduate {
@@ -645,15 +668,16 @@ button a {
 }
 
 .graduate h2 {
-    color: gold;
+    color: var(--main-color);
     font-size: 50px;
     margin-bottom: 50px;
 }
 
 .graduate p {
-    font-size: 16px;
+    font-size: 30px;
     margin-bottom: 100px;
     text-transform: capitalize;
+    padding: 30px;
 }
 
 .graduate img {
@@ -664,7 +688,7 @@ button a {
 
 .graduate h1 {
     text-transform: capitalize;
-    color: gold;
+    color: var(--main-color);
 }
 
 .graduate h3 {
@@ -672,8 +696,14 @@ button a {
 }
 
 .graduate span {
-    color: gold;
+    color: var(--main-color);
     font-size: 100px;
+}
+
+@media (max-width: 1199px) {
+    .graduate p {
+        font-size: 20px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -682,7 +712,8 @@ button a {
     }
 
     .graduate p {
-        font-size: 14px;
+        font-size: 16px;
+        line-height: 25px;
     }
 
     .graduate img {
@@ -690,6 +721,7 @@ button a {
         height: 20%;
         border-radius: 50%;
     }
+
 }
 
 /* ENDS */
@@ -699,6 +731,7 @@ button a {
     width: 100%;
     height: 100%;
     background-color: rgb(255, 255, 255);
+    padding-top: 100px;
 }
 
 .events h1 {
@@ -721,15 +754,15 @@ button a {
     border: 2px solid;
     text-align: center;
     font-size: 50px;
-    border-color: gold;
-    color: gold;
+    border-color: var(--main-color);
+    color: var(--main-color);
     padding: 30px 30px;
     display: grid;
 }
 
 .spans {
     font-size: 20px;
-    color: gold;
+    color: var(--main-color);
 }
 
 .event-details {
@@ -763,6 +796,7 @@ button a {
     width: 100%;
     min-height: 100vh;
     background-color: black;
+    padding-top: 100px;
 }
 
 .news-letter {
@@ -777,30 +811,24 @@ button a {
 }
 
 .cover {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 50px;
     margin-bottom: 30px;
 
 }
 
-.cover h1 {
-    background-color: white;
-    color: white;
-    width: 160%;
-}
-
-
 .news-letter a {
     width: 60%;
     padding: 10px;
-    background-color: gold;
+    color: white;
+    padding: 12px 40px;
+    border-radius: 20px;
+    font-size: 20px;
+    text-transform: capitalize;
+    background-color: var(--main-color);
 }
 
 .hor {
-    border-bottom: 2px solid;
-    width: 70%;
+    border-bottom: 1px solid;
+    width: 100%;
     margin: 0 auto;
     color: rgb(172, 165, 165);
 }
@@ -839,7 +867,7 @@ li {
 }
 
 li i {
-    color: gold;
+    color: var(--main-color);
     font-size: 20px;
 }
 
@@ -850,7 +878,7 @@ li a {
 
 
 li a:hover {
-    color: gold;
+    color: var(--main-color);
 }
 
 li h1 {
@@ -869,9 +897,9 @@ li h1 {
 }
 
 .footer-horizontail-line {
-    border-bottom: 2px solid;
+    border-bottom: 1px solid;
     margin: 0 auto;
-    width: 90%;
+    width: 100%;
     color: rgb(172, 165, 165);
     margin-top: 100px;
 }
@@ -883,13 +911,12 @@ li h1 {
 }
 
 .template a {
-    color: gold;
+    color: var(--main-color);
 }
 
 .template {
     display: flex;
     justify-content: space-between;
-    margin: 50px;
 }
 
 .template a {
@@ -935,9 +962,8 @@ li h1 {
         font-size: 20px;
     }
 
-    li p{
+    li p {
         font-size: 17px;
     }
-   
 
 }
